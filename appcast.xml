@@ -3,5 +3,14 @@
   <channel>
     <title>AudioSelector</title>
     <language>de</language>
+    <item>
+      <title>AudioSelector 1.6.0</title>
+      <pubDate>Mon, 14 Dec 2026 16:27:35 GMT</pubDate>
+      <sparkle:version>13</sparkle:version>
+      <sparkle:shortVersionString>1.6.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Automatische Updates: AudioSelector hält sich jetzt selbst aktuell (Einstellungen und Menü „Nach Updates suchen…“)</li><li>Automatic updates: AudioSelector now keeps itself up to date (Settings and menu “Check for Updates…”)</li><li>Neues Menüleisten-Symbol im Stil des App-Icons</li><li>New menu bar icon matching the app icon</li></ul>]]></description>
+      <enclosure url="https://github.com/bd5nf5qbmt-crypto/AudioSelector-Releases/releases/download/v1.6.0/AudioSelector-1.6.0.dmg" sparkle:edSignature="SeR1DKo45pM8qDep51o8iEa84ngjCGJgAl2I+B7w4Qt4da2Upjtnp1W0IoRT/tmt2rKFT0IwnLDWIEtXT1feBQ==" length="4242300" type="application/octet-stream"/>
+    </item>
   </channel>
 </rss>
