@@ -4,6 +4,15 @@
     <title>AudioSelector</title>
     <language>de</language>
     <item>
+      <title>AudioSelector 1.6.1</title>
+      <pubDate>Wed, 16 Dec 2026 15:34:52 GMT</pubDate>
+      <sparkle:version>14</sparkle:version>
+      <sparkle:shortVersionString>1.6.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Scrollen nach unten zoomt jetzt in die Wellenform hinein, nach oben wieder heraus</li><li>Scrolling down now zooms into the waveform, scrolling up zooms out</li></ul>]]></description>
+      <enclosure url="https://github.com/bd5nf5qbmt-crypto/AudioSelector-Releases/releases/download/v1.6.1/AudioSelector-1.6.1.dmg" sparkle:edSignature="pdgjxxjcQ5516jscX1OtCAPGSmprMaLJIU9qE5851o3Lud8aZM3nm2Viv2Q/7MPSKaQ75fqw/Ecz6LzS845SBg==" length="4242266" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>AudioSelector 1.6.0</title>
       <pubDate>Mon, 14 Dec 2026 16:27:35 GMT</pubDate>
       <sparkle:version>13</sparkle:version>
