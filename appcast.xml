@@ -4,6 +4,15 @@
     <title>AudioSelector</title>
     <language>de</language>
     <item>
+      <title>AudioPreview 1.7.0</title>
+      <pubDate>Sat, 26 Dec 2026 14:04:33 GMT</pubDate>
+      <sparkle:version>15</sparkle:version>
+      <sparkle:shortVersionString>1.7.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>AudioSelector heißt jetzt AudioPreview. Einstellungen und Freigaben bleiben erhalten</li><li>AudioSelector is now called AudioPreview. Your settings and permissions are kept</li><li>Neue Exporte liegen in „Musik/AudioPreview Exporte“, der alte Ordner bleibt unverändert</li><li>New exports go to “Music/AudioPreview Exports”, the old folder stays untouched</li><li>Im Programme-Ordner heißt die Datei nach dem Update noch „AudioSelector“. Du kannst sie nach dem Beenden der App einfach umbenennen</li><li>In Applications the file is still called “AudioSelector” after the update. Quit the app and rename it if you like</li></ul>]]></description>
+      <enclosure url="https://github.com/bd5nf5qbmt-crypto/AudioSelector-Releases/releases/download/v1.7.0/AudioPreview-1.7.0.dmg" sparkle:edSignature="ykV+CTZgzP0SEv4v+RUPUGEU7gwUMHU96X4PVfyqgvJZbl2DN61oxZ+134fgEmSKBxXE3Tqf31KElB+0Y6yjCA==" length="4240867" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>AudioSelector 1.6.1</title>
       <pubDate>Wed, 16 Dec 2026 15:34:52 GMT</pubDate>
       <sparkle:version>14</sparkle:version>
